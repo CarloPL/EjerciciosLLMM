@@ -28,3 +28,8 @@ h2{
 .hora{
     background-color: rgb(89, 103, 184) ;
 }
+
+p{
+    font-style: italic;
+    font: normal 20pxx Arial, Sans-serif;
+}

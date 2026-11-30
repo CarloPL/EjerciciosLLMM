@@ -46,8 +46,30 @@
             color: red;
         }
 
-        /* :not(selector) → selecciona todo lo que no coincide con selector 
+        /* :not(selector) → selecciona todo lo que no coincide con selector */
         li:not(:first-child):not(:last-child) {
-            background-color: lightgray;
+            background-color: rgb(255, 150, 250);
         }
-        */
+        
+        #caja p:not(:first-child):not(:last-child){
+            background-color: yellow;
+        }
+
+        a:link{
+            color: violet; 
+            text-decoration: none;
+            transition: all 0.5s;
+        }
+
+        a:visited{
+            color: blueviolet;
+        }
+
+        a:hover{
+            color: rgb(233, 66, 233);
+            font-size: 18px;
+            transition: all 0.5s;
+            text-shadow: 0 2px 4px rgb(245, 170, 241);
+        }
+
+
