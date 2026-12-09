@@ -1,0 +1,65 @@
+header{
+    font-size: 30px;
+}
+
+h2{
+    color: red;
+}
+
+#noticias h2{
+    color: blue;
+    background: linear-gradient(to right, red, yellow, green, blue, purple);
+}
+
+.tabla,th,td{
+    border: 1px solid;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.aula{
+    background-color: rgb(155, 116, 192) ;
+    filter: invert(1);
+}
+
+.dia{
+    background-color: rgb(119, 230, 230);
+    filter: sepia(1);
+}
+
+.hora{
+    background-color: rgb(89, 103, 184) ;
+    filter: blur(5px);
+}
+
+#imagen{
+    width: 300px;
+    height: 300px; 
+    filter: grayscale(67%);
+    filter: sepia(100%);
+    /*filter: drop-shadow(10px 10px 5px black);*/
+}
+
+p{
+    font-style: italic;
+    font: normal 20px Arial, Sans-serif;
+}
+
+#separacionpalabras{
+    word-spacing: 10px;
+    line-height: 100px;
+    text-decoration: none;
+}
+
+.caja1{
+    width: 400px;
+    height: 100px;
+    padding: 20px;
+    border: 10px outset;
+    box-shadow: 10px 10px 10px black;
+    margin: 10px auto;
+    overflow: scroll;
+        background: radial-gradient(circle, rgb(0, 255, 234), rgb(234, 0, 255));
+}
+

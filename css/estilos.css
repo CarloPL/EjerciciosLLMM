@@ -1,35 +1,41 @@
-header{
-    font-size: 30px;
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
 }
 
-h2{
-    color: red;
-}
-
-#noticias h2{
+h1,h2{
     color: blue;
 }
 
-.tabla,th,td{
-    border: 1px solid;
-    margin-left: auto;
-    margin-right: auto;
+header{
     text-align: center;
 }
 
-.aula{
-    background-color: rgb(155, 116, 192) ;
+main p{
+    line-height: 1.5;
 }
 
-.dia{
-    background-color: rgb(119, 230, 230);
-}
-
-.hora{
-    background-color: rgb(89, 103, 184) ;
-}
-
-p{
+h3 + p{
     font-style: italic;
-    font: normal 20pxx Arial, Sans-serif;
+}
+
+.noticia h3{
+    color: red;
+}
+
+#como-llegar{
+    text-align: center;
+}
+
+#tabla caption{
+    font-weight: bold;
+    color: #0000c5;
+}
+
+a[href^="https"]{
+    font-weight: bold;
+}
+
+a[title]{
+    font-style: italic;
 }
