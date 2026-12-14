@@ -142,11 +142,29 @@ header h1{
     color: white;
 }
 
-#watermark{  
-    background-image:url(/imagenes/logo.png);
-    background-size: 200px;
-    background-repeat: no-repeat;
-    background-color: rgba(255, 255, 255, 0.842);
-    background-blend-mode: lighten; 
-    /* Fusiona la imagen con el blanco de fondo dejando el tono más claro (solo afecta al fondo) */
+/* #watermark {
+  background-image: url(/imagenes/logo-suave.png);
+  background-repeat: no-repeat;
+  background-size: 220px;
+} 
+Esto valdria si la imagen no tuviera fondo
+*/
+
+#watermark {
+  position: relative; /* para que el logo no se salga de la caja */
+  z-index: 0;         /* para que el -1 de abajo no desaparezca detras del fondo */
+}
+
+/* El before se hace para que dando igual el color del fondo sea transparente*/
+/* Y tambien por si la imagen tiene un fondo de otro color*/
+#watermark::before {
+  content: ""; /* obligatorio para que exista el ::before */
+  position: absolute; /* para que flote sin mover el texto */
+  inset: 0;  /* obligatorio para que tenga tamaño y se vea el logo */
+  z-index: -1;
+
+  background-image: url(/imagenes/logo.png);
+  background-repeat: no-repeat;
+  background-size: 220px;
+  opacity: 0.15;
 }
