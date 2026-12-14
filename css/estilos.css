@@ -161,7 +161,7 @@ Esto valdria si la imagen no tuviera fondo
   content: ""; /* obligatorio para que exista el ::before */
   position: absolute; /* para que flote sin mover el texto */
   inset: 0;  /* obligatorio para que tenga tamaño y se vea el logo */
-  z-index: -1;
+  z-index: -1; /* Para que se mantenga detras del texto*/
 
   background-image: url(/imagenes/logo.png);
   background-repeat: no-repeat;
