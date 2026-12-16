@@ -6,6 +6,10 @@ body{
     background-color: #eef2f7;
 }
 
+h1{
+    text-shadow: 2px 2px 4px #000000;
+}
+
 h1,h2{
     color: blue;
 }
@@ -13,6 +17,7 @@ h1,h2{
 header{
     text-align: center;
     color: #ffffff;
+    background-image: linear-gradient(to right, #1a3c6e, #3a7bd5);
 }
 
 main p{
@@ -115,11 +120,16 @@ header, nav, main, aside, footer{
 .noticia{
     padding: 10px;
     margin: 10px 0;
+    border-width: 0px 0px 0px 6px;
+    border-style: solid;
+    border-color: blue;
+    box-shadow: #999999 3px 3px 6px;
 }
 
 #tabla{
     width: 70%;
     margin: 10px auto;
+    border-collapse:  collapse;
 }
 
 th,td{
@@ -134,33 +144,31 @@ main, aside{
     background-color: #ffffff;
 }
 
-header, nav, footer{
-    background-color: rgb(0, 0, 133);
-}
-
 header h1{
     color: white;
 }
 
-/* #watermark {
-  background-image: url(/imagenes/logo-suave.png);
+/*#watermark {
+  background-image: url(/imagenes/logo.png);
   background-repeat: no-repeat;
   background-size: 220px;
-} 
-Esto valdria si la imagen no tuviera fondo
-*/
+}
+/*Esto valdria si la imagen no tuviera fondo*/
 
+
+/*::before crea un hijo virtual justo antes del contenido de un 
+elemento HTML sin tocar el marcado */
 #watermark {
-  position: relative; /* para que el logo no se salga de la caja */
+  position: relative;  /*para que el logo no se salga de la caja */
   z-index: 0;         /* para que el -1 de abajo no desaparezca detras del fondo */
 }
 
-/* El before se hace para que dando igual el color del fondo sea transparente*/
-/* Y tambien por si la imagen tiene un fondo de otro color*/
+/* El before se hace para que dando igual el color del fondo sea transparente
+ Y tambien por si la imagen tiene un fondo de otro color*/
 #watermark::before {
-  content: ""; /* obligatorio para que exista el ::before */
-  position: absolute; /* para que flote sin mover el texto */
-  inset: 0;  /* obligatorio para que tenga tamaño y se vea el logo */
+  content: "";  /*obligatorio para que exista el ::before */
+  position: absolute; /* para que flote sin mover el texto*/ 
+  inset: 0;   /*obligatorio para que tenga tamaño y se vea el logo */
   z-index: -1; /* Para que se mantenga detras del texto*/
 
   background-image: url(/imagenes/logo.png);
@@ -168,3 +176,38 @@ Esto valdria si la imagen no tuviera fondo
   background-size: 220px;
   opacity: 0.15;
 }
+
+#tabla, th ,td{
+    border: 1px solid #999999;
+}
+
+aside{
+    box-shadow: inset 0px 0px 10px gray;
+}
+
+details{
+    border: 2px dashed blue;
+    border-radius: 8px;
+    background-image: radial-gradient(ellipse, #ffffff, #dce6f2);
+}
+
+main, aside, .noticia{
+    border-radius: 10px;
+}
+
+iframe{
+    border: 4px double gray;
+}
+
+header img{
+    border-radius: 50%;
+}
+
+footer{
+    background-image: linear-gradient(to top, #1a3c6e, #3a7bd5);
+}
+
+nav{
+    background-image: linear-gradient(45deg, #1a3c6e, #3a7bd5, #1a3c6e);
+}
+
